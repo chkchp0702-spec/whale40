@@ -1,8 +1,8 @@
-# 고래 40 · 2026-11-29
+# 고래 40 · 2026-11-30
 
 1년 수익률 기준 기관 TOP 20 + 유명인 TOP 20
 
-_전일(2026-11-28) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · NEW 신규 진입_
+_전일(2026-11-29) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · NEW 신규 진입_
 
 ## 🔔 새로 올라온 13F
 
@@ -98,7 +98,7 @@ _전일(2026-11-28) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 | 17 | – | Ruane, Cunniff & Goldfarb | **+12.9%** | · | TSM TSMC, FWONK Liberty Media, GOOGL 알파벳 A |
 | 18 | – | First Eagle Investment Management | **+12.8%** | · | GOOG 알파벳 C, BDX 벡톤디킨슨, META 메타 |
 | 19 | – | D1 Capital Partners | **+12.7%** | · | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
-| 20 | – | Farallon Capital Management | **+12.5%** | · | WBD 워너브러더스, KVUE Kenvue |
+| 20 | – | Farallon Capital Management | **+11.9%** | -0.6p | WBD 워너브러더스, KVUE Kenvue |
 
 ## 유명인 TOP 20
 
@@ -112,7 +112,7 @@ _전일(2026-11-28) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 | 6 | – | 폴 싱어 | **+19.4%** | · | PSX 필립스66, TFPM 트리플플래그, QQQ 나스닥100 ETF |
 | 7 | – | 모니시 파브라이 | **+18.3%** | · | HCC 워리어멧콜, RIG 트랜스오션, AMR 알파메탈러지컬 |
 | 8 | – | 키스 마이스터 | **+18.2%** | · | WGS 진디엑스, VST Vistra, VSTS 베스티스 |
-| 9 | – | 크리스 블룸스트란 | **+18.1%** | +0.1p | BRK-B Berkshire Hathaway, BRK-A Berkshire Hathaway, DG 달러제너럴 |
+| 9 | – | 크리스 블룸스트란 | **+18.1%** | · | BRK-B Berkshire Hathaway, BRK-A Berkshire Hathaway, DG 달러제너럴 |
 | 10 | – | 빌 나이그렌 | **+15.1%** | · | CRM 세일즈포스, IQV Iqvia, ICE ICE |
 | 11 | – | 댄 선드하임 | **+12.7%** | · | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
 | 12 | – | 브루스 버코위츠 | **+12.7%** | · | JOE 세인트조, EPD 엔터프라이즈프로덕츠, BRK-B Berkshire Hathaway |
