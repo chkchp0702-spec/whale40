@@ -1,34 +1,29 @@
-# 고래 40 · 2026-11-28
+# 고래 40 · 2026-11-29
 
 1년 수익률 기준 기관 TOP 20 + 유명인 TOP 20
 
-_전일(2026-11-27) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · NEW 신규 진입_
+_전일(2026-11-28) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · NEW 신규 진입_
 
 ## 🔔 새로 올라온 13F
 
 최근 새 공시 없음. 13F는 분기마다(2·5·8·11월 중순) 몰려서 올라옵니다.
 
-## 🔄 TOP 20 변동
-
-- 유명인 진입: 프렘 왓사
-- 유명인 이탈: 조지 소로스
-
 ## 🤝 여러 곳이 함께 보유한 종목
 
 | 종목 | 보유 | 전일 | 합계 주식수 | 합계 평가액 | 편입 | 편출 |
 |---|---|---|---|---|---|---|
-| META 메타 | 12곳 | -1 | 17,177,638 | $12.46B | 4 | 5 |
-| GOOGL 알파벳 A | 10곳 | -1 | 103,713,853 | $35.69B | 1 | 4 |
+| META 메타 | 12곳 | · | 17,177,638 | $12.46B | 4 | 5 |
+| GOOGL 알파벳 A | 10곳 | · | 103,713,853 | $35.69B | 1 | 4 |
 | GOOG 알파벳 C | 8곳 | · | 63,822,634 | $21.75B | 1 | 3 |
 | V 비자 | 8곳 | · | 46,385,794 | $16.67B | 1 | 2 |
-| AMZN 아마존 | 8곳 | -1 | 51,265,542 | $12.78B | 5 | 1 |
-| COF 캐피털원 | 8곳 | -1 | 29,305,200 | $5.66B | 3 | 0 |
+| AMZN 아마존 | 8곳 | · | 51,265,542 | $12.78B | 5 | 1 |
+| COF 캐피털원 | 8곳 | · | 29,305,200 | $5.66B | 3 | 0 |
 | TSM TSMC | 7곳 | · | 11,881,572 | $5.42B | 3 | 0 |
 | DIS 디즈니 | 7곳 | · | 29,125,592 | $3.05B | 1 | 2 |
-| SPGI S&P글로벌 | 6곳 | -1 | 15,928,972 | $6.28B | 3 | 1 |
+| SPGI S&P글로벌 | 6곳 | · | 15,928,972 | $6.28B | 3 | 1 |
 | BKNG 부킹홀딩스 | 6곳 | · | 36,992,166 | $6.03B | 4 | 1 |
 | UNP 유니온퍼시픽 | 6곳 | · | 7,243,471 | $1.97B | 0 | 6 |
-| MSFT 마이크로소프트 | 5곳 | -1 | 22,022,353 | $11.30B | 1 | 3 |
+| MSFT 마이크로소프트 | 5곳 | · | 22,022,353 | $11.30B | 1 | 3 |
 | SCHW 찰스슈왑 | 5곳 | · | 103,416,662 | $10.11B | 0 | 2 |
 | ELV 엘리번스 | 5곳 | · | 11,282,936 | $4.39B | 0 | 2 |
 | DHR 다나허 | 5곳 | · | 15,254,674 | $3.38B | 3 | 3 |
@@ -37,16 +32,16 @@ _전일(2026-11-27) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 
 | 종목 | 편입 | 편출 | 순증감 | 전일 | 보유 | 합계 평가액 |
 |---|---|---|---|---|---|---|
-| AMZN 아마존 | 5 | 1 | **+4** | +1 | 8곳 | $12.78B |
-| COF 캐피털원 | 3 | 0 | **+3** | -1 | 8곳 | $5.66B |
-| TSM TSMC | 3 | 0 | **+3** | +1 | 7곳 | $5.42B |
+| AMZN 아마존 | 5 | 1 | **+4** | · | 8곳 | $12.78B |
+| COF 캐피털원 | 3 | 0 | **+3** | · | 8곳 | $5.66B |
+| TSM TSMC | 3 | 0 | **+3** | · | 7곳 | $5.42B |
 | BKNG 부킹홀딩스 | 4 | 1 | **+3** | · | 6곳 | $6.03B |
 | UBER 우버 | 3 | 0 | **+3** | · | 4곳 | $1.74B |
 | ONON ON AG | 3 | 0 | **+3** | · | 3곳 | $363.7M |
 | ORCL 오라클 | 3 | 0 | **+3** | · | 3곳 | $1.81B |
 | SGI Somnigroup Internation | 3 | 0 | **+3** | · | 3곳 | $762.1M |
 | MLM Martin Marietta Matls | 3 | 0 | **+3** | · | 3곳 | $1.57B |
-| SPGI S&P글로벌 | 3 | 1 | **+2** | +1 | 6곳 | $6.28B |
+| SPGI S&P글로벌 | 3 | 1 | **+2** | · | 6곳 | $6.28B |
 | APO 아폴로 | 3 | 1 | **+2** | · | 5곳 | $877.5M |
 | CI 시그나 | 2 | 0 | **+2** | · | 4곳 | $4.21B |
 
@@ -55,7 +50,7 @@ _전일(2026-11-27) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 | 종목 | 편입 | 편출 | 순증감 | 전일 | 보유 | 합계 평가액 |
 |---|---|---|---|---|---|---|
 | UNP 유니온퍼시픽 | 0 | 6 | **-6** | · | 6곳 | $1.97B |
-| RVMD 레볼루션메디슨 | 0 | 5 | **-5** | -1 | 4곳 | $3.22B |
+| RVMD 레볼루션메디슨 | 0 | 5 | **-5** | · | 4곳 | $3.22B |
 | CRL Charles RIV Labs Intl | 0 | 4 | **-4** | · | 3곳 | $784.9M |
 | GOOGL 알파벳 A | 1 | 4 | **-3** | · | 10곳 | $35.69B |
 | TMO 써모피셔 | 0 | 3 | **-3** | · | 4곳 | $3.20B |
@@ -64,7 +59,7 @@ _전일(2026-11-27) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 | TPX Somnigroup Internation | 0 | 3 | **-3** | · | 0곳 | $0 |
 | GOOG 알파벳 C | 1 | 3 | **-2** | · | 8곳 | $21.75B |
 | ELV 엘리번스 | 0 | 2 | **-2** | · | 5곳 | $4.39B |
-| MSFT 마이크로소프트 | 1 | 3 | **-2** | +1 | 5곳 | $11.30B |
+| MSFT 마이크로소프트 | 1 | 3 | **-2** | · | 5곳 | $11.30B |
 | SCHW 찰스슈왑 | 0 | 2 | **-2** | · | 5곳 | $10.11B |
 
 ## 📊 분기별 보유 펀드 수 추이
@@ -84,51 +79,51 @@ _전일(2026-11-27) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 
 | # | 전일 | 이름 | 1년 | 증감 | 상위 보유 |
 |---|---|---|---|---|---|
-| 1 | – | Slate Path Capital | **+43.7%** | +1.5p | UNP 유니온퍼시픽, U 유니티, RIVN Rivian Automotive |
-| 2 | – | EcoR1 Capital | **+35.6%** | +2.8p | ZYME 자임웍스, ANAB 아냅티스바이오, BMY BMS |
-| 3 | – | BVF | **+32.5%** | +1.0p | RVMD 레볼루션메디슨, KYMR 카이메라, GHRS GH Research |
-| 4 | – | Baker Bros. Advisors | **+26.7%** | +0.7p | INCY 인사이트, ONC BeOne Medicines, RVMD 레볼루션메디슨 |
-| 5 | – | Glenview Capital Management | **+24.3%** | +1.2p | GPN 글로벌페이먼츠, THC 테닛헬스케어, META 메타 |
-| 6 | – | Lakewood Capital Management | **+20.7%** | +1.9p | CI 시그나, AXTA Axalta Coating SYS, ICLR Icon PUB |
-| 7 | – | Viking Global Investors | **+19.8%** | +1.1p | TSM TSMC, V 비자, APD 에어프로덕츠 |
-| 8 | – | Boston Partners | **+19.0%** | +0.9p | AMZN 아마존, MSFT 마이크로소프트, JPM JP모건 |
-| 9 | – | Ariel Investments | **+18.5%** | +0.8p | MSGE Madison Square Garden, AMG Affiliated Managers, CRL Charles RIV Labs Intl |
-| 10 | – | Perceptive Advisors | **+18.0%** | +1.1p | PRAX 프락시스, AMLX Amylyx Pharmaceuticals, SYRE Spyre Therapeutics |
-| 11 | – | Empyrean Capital Partners | **+17.2%** | +0.9p | NONE Pagerduty, AER Aercap, VSAT Viasat |
-| 12 | ▲1 | Gates Capital Management | **+15.2%** | +0.7p | HYG 하이일드채권, TIC TIC Solutions, PNR Pentair |
-| 13 | ▼1 | Harris Associates | **+15.1%** | +0.4p | CRM 세일즈포스, IQV Iqvia, ICE ICE |
-| 14 | – | Deep Track Capital | **+14.6%** | +1.2p | GH 가던트헬스, BMRN Biomarin Pharmaceutica, IMVT 이뮤노반트 |
-| 15 | ▲3 | Avoro Capital Advisors | **+13.7%** | +1.9p | UTHR 유나이티드테라퓨틱스, ASND 아센디스, KRYS 크리스탈바이오텍 |
-| 16 | ▼1 | Dodge & Cox | **+13.1%** | +0.7p | JCI Johnson Controls Inter, SCHW 찰스슈왑, MSFT 마이크로소프트 |
-| 17 | ▼1 | Ruane, Cunniff & Goldfarb | **+12.9%** | +0.6p | TSM TSMC, FWONK Liberty Media, GOOGL 알파벳 A |
-| 18 | ▲1 | First Eagle Investment Management | **+12.8%** | +1.4p | GOOG 알파벳 C, BDX 벡톤디킨슨, META 메타 |
-| 19 | ▲1 | D1 Capital Partners | **+12.7%** | +3.0p | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
-| 20 | ▼3 | Farallon Capital Management | **+12.5%** | +0.6p | WBD 워너브러더스, KVUE Kenvue |
+| 1 | – | Slate Path Capital | **+43.7%** | · | UNP 유니온퍼시픽, U 유니티, RIVN Rivian Automotive |
+| 2 | – | EcoR1 Capital | **+35.6%** | · | ZYME 자임웍스, ANAB 아냅티스바이오, BMY BMS |
+| 3 | – | BVF | **+32.5%** | · | RVMD 레볼루션메디슨, KYMR 카이메라, GHRS GH Research |
+| 4 | – | Baker Bros. Advisors | **+26.7%** | · | INCY 인사이트, ONC BeOne Medicines, RVMD 레볼루션메디슨 |
+| 5 | – | Glenview Capital Management | **+24.3%** | · | GPN 글로벌페이먼츠, THC 테닛헬스케어, META 메타 |
+| 6 | – | Lakewood Capital Management | **+20.7%** | · | CI 시그나, AXTA Axalta Coating SYS, ICLR Icon PUB |
+| 7 | – | Viking Global Investors | **+19.8%** | · | TSM TSMC, V 비자, APD 에어프로덕츠 |
+| 8 | – | Boston Partners | **+19.0%** | · | AMZN 아마존, MSFT 마이크로소프트, JPM JP모건 |
+| 9 | – | Ariel Investments | **+18.5%** | · | MSGE Madison Square Garden, AMG Affiliated Managers, CRL Charles RIV Labs Intl |
+| 10 | – | Perceptive Advisors | **+18.0%** | · | PRAX 프락시스, AMLX Amylyx Pharmaceuticals, SYRE Spyre Therapeutics |
+| 11 | – | Empyrean Capital Partners | **+17.2%** | · | NONE Pagerduty, AER Aercap, VSAT Viasat |
+| 12 | – | Gates Capital Management | **+15.2%** | · | HYG 하이일드채권, TIC TIC Solutions, PNR Pentair |
+| 13 | – | Harris Associates | **+15.1%** | · | CRM 세일즈포스, IQV Iqvia, ICE ICE |
+| 14 | – | Deep Track Capital | **+14.6%** | · | GH 가던트헬스, BMRN Biomarin Pharmaceutica, IMVT 이뮤노반트 |
+| 15 | – | Avoro Capital Advisors | **+13.7%** | · | UTHR 유나이티드테라퓨틱스, ASND 아센디스, KRYS 크리스탈바이오텍 |
+| 16 | – | Dodge & Cox | **+13.1%** | · | JCI Johnson Controls Inter, SCHW 찰스슈왑, MSFT 마이크로소프트 |
+| 17 | – | Ruane, Cunniff & Goldfarb | **+12.9%** | · | TSM TSMC, FWONK Liberty Media, GOOGL 알파벳 A |
+| 18 | – | First Eagle Investment Management | **+12.8%** | · | GOOG 알파벳 C, BDX 벡톤디킨슨, META 메타 |
+| 19 | – | D1 Capital Partners | **+12.7%** | · | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
+| 20 | – | Farallon Capital Management | **+12.5%** | · | WBD 워너브러더스, KVUE Kenvue |
 
 ## 유명인 TOP 20
 
 | # | 전일 | 이름 | 1년 | 증감 | 상위 보유 |
 |---|---|---|---|---|---|
-| 1 | – | 폴 힐랄 | **+57.9%** | -5.4p | DLTR 달러트리 |
-| 2 | ▲1 | 빌 밀러 | **+27.8%** | +4.3p | NBR 네이버스, GTN 그레이미디어, CRGY Crescent Energy |
-| 3 | ▼1 | 노버트 로우 | **+24.7%** | +0.8p | BRK-A Berkshire Hathaway, CROX Crocs, PDD 핀둬둬 |
-| 4 | ▲1 | 퀜틴 코피 | **+21.7%** | +3.7p | AZTA Azenta, CNC Centene |
-| 5 | ▼1 | 안드레아스 할보르센 | **+19.8%** | +1.1p | TSM TSMC, V 비자, APD 에어프로덕츠 |
-| 6 | ▲2 | 폴 싱어 | **+19.4%** | +2.7p | PSX 필립스66, TFPM 트리플플래그, QQQ 나스닥100 ETF |
-| 7 | ▲2 | 모니시 파브라이 | **+18.3%** | +2.6p | HCC 워리어멧콜, RIG 트랜스오션, AMR 알파메탈러지컬 |
-| 8 | ▼1 | 키스 마이스터 | **+18.2%** | +1.2p | WGS 진디엑스, VST Vistra, VSTS 베스티스 |
-| 9 | ▼3 | 크리스 블룸스트란 | **+18.1%** | +0.2p | BRK-B Berkshire Hathaway, BRK-A Berkshire Hathaway, DG 달러제너럴 |
-| 10 | – | 빌 나이그렌 | **+15.1%** | +0.4p | CRM 세일즈포스, IQV Iqvia, ICE ICE |
-| 11 | ▲5 | 댄 선드하임 | **+12.7%** | +3.0p | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
-| 12 | – | 브루스 버코위츠 | **+12.7%** | +1.1p | JOE 세인트조, EPD 엔터프라이즈프로덕츠, BRK-B Berkshire Hathaway |
-| 13 | ▼2 | 워런 버핏 | **+11.8%** | +0.1p | AAPL 애플, AXP 아메리칸익스프레스, KO 코카콜라 |
-| 14 | ▼1 | 팻 도시 | **+11.6%** | +1.0p | VEEV Veeva SYS, APP 앱러빈, META 메타 |
-| 15 | ▼1 | 넬슨 펠츠 | **+11.5%** | +1.2p | GE GE, SOLV Solventum, GEHC GE HealthCare Technolo |
-| 16 | ▼1 | 제프 스미스 | **+10.7%** | +0.7p | IJH Ishares, QRVO Qorvo, KVUE Kenvue |
-| 17 | ▲2 | 세스 클라만 | **+10.2%** | +1.6p | AMZN 아마존, ELV 엘리번스, QSR Restaurant Brands Intl |
-| 18 | – | 크리스 혼 | **+10.1%** | +0.6p | GE GE, V 비자, MCO 무디스 |
-| 19 | ▼2 | 리루 | **+10.1%** | +0.4p | PDD 핀둬둬, GOOGL 알파벳 A, GOOG 알파벳 C |
-| 20 | NEW | 프렘 왓사 | **+9.0%** | · | EQX Equinox Gold, EGO 엘도라도골드, KHC 크래프트하인즈 |
+| 1 | – | 폴 힐랄 | **+57.9%** | · | DLTR 달러트리 |
+| 2 | – | 빌 밀러 | **+27.8%** | · | NBR 네이버스, GTN 그레이미디어, CRGY Crescent Energy |
+| 3 | – | 노버트 로우 | **+24.7%** | · | BRK-A Berkshire Hathaway, CROX Crocs, PDD 핀둬둬 |
+| 4 | – | 퀜틴 코피 | **+21.7%** | · | AZTA Azenta, CNC Centene |
+| 5 | – | 안드레아스 할보르센 | **+19.8%** | · | TSM TSMC, V 비자, APD 에어프로덕츠 |
+| 6 | – | 폴 싱어 | **+19.4%** | · | PSX 필립스66, TFPM 트리플플래그, QQQ 나스닥100 ETF |
+| 7 | – | 모니시 파브라이 | **+18.3%** | · | HCC 워리어멧콜, RIG 트랜스오션, AMR 알파메탈러지컬 |
+| 8 | – | 키스 마이스터 | **+18.2%** | · | WGS 진디엑스, VST Vistra, VSTS 베스티스 |
+| 9 | – | 크리스 블룸스트란 | **+18.1%** | +0.1p | BRK-B Berkshire Hathaway, BRK-A Berkshire Hathaway, DG 달러제너럴 |
+| 10 | – | 빌 나이그렌 | **+15.1%** | · | CRM 세일즈포스, IQV Iqvia, ICE ICE |
+| 11 | – | 댄 선드하임 | **+12.7%** | · | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
+| 12 | – | 브루스 버코위츠 | **+12.7%** | · | JOE 세인트조, EPD 엔터프라이즈프로덕츠, BRK-B Berkshire Hathaway |
+| 13 | – | 워런 버핏 | **+11.8%** | · | AAPL 애플, AXP 아메리칸익스프레스, KO 코카콜라 |
+| 14 | – | 팻 도시 | **+11.6%** | · | VEEV Veeva SYS, APP 앱러빈, META 메타 |
+| 15 | – | 넬슨 펠츠 | **+11.5%** | · | GE GE, SOLV Solventum, GEHC GE HealthCare Technolo |
+| 16 | – | 제프 스미스 | **+10.7%** | · | IJH Ishares, QRVO Qorvo, KVUE Kenvue |
+| 17 | – | 세스 클라만 | **+10.2%** | · | AMZN 아마존, ELV 엘리번스, QSR Restaurant Brands Intl |
+| 18 | – | 크리스 혼 | **+10.1%** | · | GE GE, V 비자, MCO 무디스 |
+| 19 | – | 리루 | **+10.1%** | · | PDD 핀둬둬, GOOGL 알파벳 A, GOOG 알파벳 C |
+| 20 | – | 프렘 왓사 | **+9.0%** | · | EQX Equinox Gold, EGO 엘도라도골드, KHC 크래프트하인즈 |
 
 ---
 
@@ -986,44 +981,44 @@ Q3 2026 · 34종목 · 총 $2.65B · 공시 2026-09-30
 
 | 종목 | 비중 | 주식수 | 평가액 |
 |---|---|---|---|
-| ★ EQX Equinox Gold | **24.51%** | 58,399,504 | $649.1M |
-| ★ EGO 엘도라도골드 | **19.89%** | 13,746,506 | $526.7M |
-| ★ ATS ATS | **1.69%** | 2,486,400 | $44.9M |
-| ★ BNS Bank Nova Scotia | **1.23%** | 359,100 | $32.7M |
-| ★ COTY Coty | **0.75%** | 7,673,468 | $20.0M |
-| ★ KSPI Kaspi KZ JSC | **0.38%** | 106,000 | $10.0M |
-| ★ RCI Rogers Communications | **0.18%** | 150,200 | $4.6M |
-| ★ UBER 우버 | **0.09%** | 36,100 | $2.5M |
-| ★ CNI Canadian National Rail | **0.09%** | 19,800 | $2.4M |
-| ★ IMXI International Money Ex | **0.09%** | 203,000 | $2.4M |
-| ★ SUNB Sunbelt Rentals | **0.09%** | 31,075 | $2.3M |
-| ★ CIGI Colliers Intl | **0.08%** | 25,000 | $2.2M |
-| ★ GIL Gildan Activewear | **0.05%** | 28,300 | $1.2M |
-| ★ BRSL Brightstar Lottery | **0.04%** | 110,533 | $1.1M |
+| EQX Equinox Gold | **24.51%** | 58,399,504 | $649.1M |
+| EGO 엘도라도골드 | **19.89%** | 13,746,506 | $526.7M |
+| ATS ATS | **1.69%** | 2,486,400 | $44.9M |
+| BNS Bank Nova Scotia | **1.23%** | 359,100 | $32.7M |
+| COTY Coty | **0.75%** | 7,673,468 | $20.0M |
+| KSPI Kaspi KZ JSC | **0.38%** | 106,000 | $10.0M |
+| RCI Rogers Communications | **0.18%** | 150,200 | $4.6M |
+| UBER 우버 | **0.09%** | 36,100 | $2.5M |
+| CNI Canadian National Rail | **0.09%** | 19,800 | $2.4M |
+| IMXI International Money Ex | **0.09%** | 203,000 | $2.4M |
+| SUNB Sunbelt Rentals | **0.09%** | 31,075 | $2.3M |
+| CIGI Colliers Intl | **0.08%** | 25,000 | $2.2M |
+| GIL Gildan Activewear | **0.05%** | 28,300 | $1.2M |
+| BRSL Brightstar Lottery | **0.04%** | 110,533 | $1.1M |
 
 **➕ 늘린 종목**
 
 | 종목 | 증가율 | 비중 | 주식수 (직전→현재) |
 |---|---|---|---|
-| ★ TAP Molson Coors Beverage | **+15.0%** | 3.16% | 1,994,500 → 2,294,500 |
-| ★ PFE 화이자 | **+35.6%** | 1.53% | 1,043,900 → 1,415,900 |
+| TAP Molson Coors Beverage | **+15.0%** | 3.16% | 1,994,500 → 2,294,500 |
+| PFE 화이자 | **+35.6%** | 1.53% | 1,043,900 → 1,415,900 |
 
 **➖ 줄인 종목**
 
 | 종목 | 감소율 | 비중 | 주식수 (직전→현재) |
 |---|---|---|---|
-| ★ OLA.TO Orla Mining *(전량매도)* | **-100.0%** | 0.00% | 58,399,504 → 0 |
-| ★ ELD.TO Eldorado Gold *(전량매도)* | **-100.0%** | 0.00% | 13,746,506 → 0 |
-| ★ ATS.TO ATS *(전량매도)* | **-100.0%** | 0.00% | 2,486,400 → 0 |
-| ★ BNS.TO Bank Nova Scotia *(전량매도)* | **-100.0%** | 0.00% | 359,100 → 0 |
-| ★ RCI-B.TO Rogers Communications *(전량매도)* | **-100.0%** | 0.00% | 150,200 → 0 |
-| ★ KSPI.IL Kaspi KZ JSC *(전량매도)* | **-100.0%** | 0.00% | 106,000 → 0 |
-| ★ JNJ 존슨앤드존슨 *(전량매도)* | **-100.0%** | 0.00% | 73,400 → 0 |
-| ★ IGT Brightstar Lottery *(전량매도)* | **-100.0%** | 0.00% | 68,733 → 0 |
-| ★ CPAC Cementos Pacasmayo SAA *(전량매도)* | **-100.0%** | 0.00% | 50,000 → 0 |
-| ★ CIGI.TO Colliers Intl *(전량매도)* | **-100.0%** | 0.00% | 25,000 → 0 |
-| ★ CNR.TO Canadian National Rail *(전량매도)* | **-100.0%** | 0.00% | 24,800 → 0 |
-| ★ EA Electronic Arts *(전량매도)* | **-100.0%** | 0.00% | 5,100 → 0 |
+| OLA.TO Orla Mining *(전량매도)* | **-100.0%** | 0.00% | 58,399,504 → 0 |
+| ELD.TO Eldorado Gold *(전량매도)* | **-100.0%** | 0.00% | 13,746,506 → 0 |
+| ATS.TO ATS *(전량매도)* | **-100.0%** | 0.00% | 2,486,400 → 0 |
+| BNS.TO Bank Nova Scotia *(전량매도)* | **-100.0%** | 0.00% | 359,100 → 0 |
+| RCI-B.TO Rogers Communications *(전량매도)* | **-100.0%** | 0.00% | 150,200 → 0 |
+| KSPI.IL Kaspi KZ JSC *(전량매도)* | **-100.0%** | 0.00% | 106,000 → 0 |
+| JNJ 존슨앤드존슨 *(전량매도)* | **-100.0%** | 0.00% | 73,400 → 0 |
+| IGT Brightstar Lottery *(전량매도)* | **-100.0%** | 0.00% | 68,733 → 0 |
+| CPAC Cementos Pacasmayo SAA *(전량매도)* | **-100.0%** | 0.00% | 50,000 → 0 |
+| CIGI.TO Colliers Intl *(전량매도)* | **-100.0%** | 0.00% | 25,000 → 0 |
+| CNR.TO Canadian National Rail *(전량매도)* | **-100.0%** | 0.00% | 24,800 → 0 |
+| EA Electronic Arts *(전량매도)* | **-100.0%** | 0.00% | 5,100 → 0 |
 
 ---
 
