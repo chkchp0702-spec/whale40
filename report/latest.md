@@ -1,8 +1,8 @@
-# 고래 40 · 2026-12-06
+# 고래 40 · 2026-12-07
 
 1년 수익률 기준 기관 TOP 20 + 유명인 TOP 20
 
-_전일(2026-12-05) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · NEW 신규 진입_
+_전일(2026-12-06) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · NEW 신규 진입_
 
 ## 🔔 새로 올라온 13F
 
@@ -80,19 +80,19 @@ _전일(2026-12-05) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 | # | 전일 | 이름 | 1년 | 증감 | 상위 보유 |
 |---|---|---|---|---|---|
 | 1 | – | EcoR1 Capital | **+44.0%** | · | ZYME 자임웍스, ANAB 아냅티스바이오, BMY BMS |
-| 2 | – | Slate Path Capital | **+43.5%** | +0.1p | UNP 유니온퍼시픽, U 유니티, RIVN Rivian Automotive |
+| 2 | – | Slate Path Capital | **+43.5%** | · | UNP 유니온퍼시픽, U 유니티, RIVN Rivian Automotive |
 | 3 | – | BVF | **+41.9%** | · | RVMD 레볼루션메디슨, KYMR 카이메라, GHRS GH Research |
 | 4 | – | Baker Bros. Advisors | **+35.4%** | · | INCY 인사이트, ONC BeOne Medicines, RVMD 레볼루션메디슨 |
 | 5 | – | Glenview Capital Management | **+25.3%** | · | GPN 글로벌페이먼츠, THC 테닛헬스케어, META 메타 |
 | 6 | – | Perceptive Advisors | **+22.6%** | · | PRAX 프락시스, AMLX Amylyx Pharmaceuticals, SYRE Spyre Therapeutics |
 | 7 | – | Lakewood Capital Management | **+22.1%** | · | CI 시그나, AXTA Axalta Coating SYS, ICLR Icon PUB |
 | 8 | – | Viking Global Investors | **+20.4%** | · | TSM TSMC, V 비자, APD 에어프로덕츠 |
-| 9 | – | Empyrean Capital Partners | **+20.1%** | +0.1p | NONE Pagerduty, AER Aercap, VSAT Viasat |
+| 9 | – | Empyrean Capital Partners | **+20.1%** | · | NONE Pagerduty, AER Aercap, VSAT Viasat |
 | 10 | – | Ariel Investments | **+19.2%** | · | MSGE Madison Square Garden, AMG Affiliated Managers, CRL Charles RIV Labs Intl |
 | 11 | – | Boston Partners | **+18.8%** | · | AMZN 아마존, MSFT 마이크로소프트, JPM JP모건 |
 | 12 | – | Deep Track Capital | **+17.2%** | · | GH 가던트헬스, BMRN Biomarin Pharmaceutica, IMVT 이뮤노반트 |
 | 13 | – | Avoro Capital Advisors | **+16.2%** | · | UTHR 유나이티드테라퓨틱스, ASND 아센디스, KRYS 크리스탈바이오텍 |
-| 14 | – | Gates Capital Management | **+15.9%** | +0.1p | HYG 하이일드채권, TIC TIC Solutions, PNR Pentair |
+| 14 | – | Gates Capital Management | **+15.9%** | · | HYG 하이일드채권, TIC TIC Solutions, PNR Pentair |
 | 15 | – | Vivo Capital | **+13.9%** | · | PRAX 프락시스, TRVI 트레비, ERAS 에라스카 |
 | 16 | – | Dodge & Cox | **+13.8%** | · | JCI Johnson Controls Inter, SCHW 찰스슈왑, MSFT 마이크로소프트 |
 | 17 | – | Rock Springs Capital Management | **+13.1%** | · | RVMD 레볼루션메디슨, TVTX 트래비어, LLY 일라이릴리 |
@@ -116,13 +116,13 @@ _전일(2026-12-05) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 | 10 | – | 크리스 혼 | **+14.3%** | · | GE GE, V 비자, MCO 무디스 |
 | 11 | – | 크리스 블룸스트란 | **+13.6%** | · | BRK-B Berkshire Hathaway, BRK-A Berkshire Hathaway, DG 달러제너럴 |
 | 12 | – | 브루스 버코위츠 | **+12.2%** | · | JOE 세인트조, EPD 엔터프라이즈프로덕츠, BRK-B Berkshire Hathaway |
-| 13 | ▲1 | 프렘 왓사 | **+11.9%** | +0.3p | EQX Equinox Gold, EGO 엘도라도골드, KHC 크래프트하인즈 |
-| 14 | ▼1 | 제프 스미스 | **+11.8%** | · | IJH Ishares, QRVO Qorvo, KVUE Kenvue |
+| 13 | – | 프렘 왓사 | **+11.9%** | · | EQX Equinox Gold, EGO 엘도라도골드, KHC 크래프트하인즈 |
+| 14 | – | 제프 스미스 | **+11.8%** | · | IJH Ishares, QRVO Qorvo, KVUE Kenvue |
 | 15 | – | 빌 나이그렌 | **+11.3%** | · | CRM 세일즈포스, IQV Iqvia, ICE ICE |
 | 16 | – | 팻 도시 | **+10.9%** | · | VEEV Veeva SYS, APP 앱러빈, META 메타 |
 | 17 | – | 댄 선드하임 | **+10.8%** | · | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
-| 18 | – | 워런 버핏 | **+10.5%** | +0.1p | AAPL 애플, AXP 아메리칸익스프레스, KO 코카콜라 |
-| 19 | – | 세스 클라만 | **+9.5%** | +0.1p | AMZN 아마존, ELV 엘리번스, QSR Restaurant Brands Intl |
+| 18 | – | 워런 버핏 | **+10.5%** | · | AAPL 애플, AXP 아메리칸익스프레스, KO 코카콜라 |
+| 19 | – | 세스 클라만 | **+9.5%** | · | AMZN 아마존, ELV 엘리번스, QSR Restaurant Brands Intl |
 | 20 | – | 조지 소로스 | **+8.8%** | · | NONE Pg&e, XLE 에너지 ETF, INTC 인텔 |
 
 ---
