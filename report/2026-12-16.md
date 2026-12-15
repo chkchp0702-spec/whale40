@@ -8,11 +8,6 @@ _전일(2026-12-14) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 
 최근 새 공시 없음. 13F는 분기마다(2·5·8·11월 중순) 몰려서 올라옵니다.
 
-## 🔄 TOP 20 변동
-
-- 기관 진입: Deep Track Capital
-- 기관 이탈: Dodge & Cox
-
 ## 🤝 여러 곳이 함께 보유한 종목
 
 | 종목 | 보유 | 전일 | 합계 주식수 | 합계 평가액 | 편입 | 편출 |
@@ -29,9 +24,9 @@ _전일(2026-12-14) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 | DIS 디즈니 | 7곳 | · | 29,125,592 | $3.05B | 1 | 2 |
 | UNP 유니온퍼시픽 | 7곳 | +1 | 8,984,774 | $2.45B | 1 | 6 |
 | SPGI S&P글로벌 | 6곳 | · | 15,928,972 | $6.28B | 3 | 1 |
-| TMO 써모피셔 | 6곳 | +2 | 5,228,538 | $3.53B | 1 | 3 |
-| DHR 다나허 | 6곳 | +1 | 15,330,974 | $3.40B | 3 | 3 |
+| TMO 써모피셔 | 6곳 | +2 | 5,338,938 | $3.60B | 2 | 3 |
 | CPNG Coupang | 6곳 | +2 | 130,367,139 | $1.81B | 1 | 2 |
+| WAT Waters | 6곳 | +1 | 4,060,400 | $1.78B | 2 | 2 |
 
 ## 📈 편입이 몰린 종목
 
@@ -44,11 +39,11 @@ _전일(2026-12-14) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 | UBER 우버 | 3 | 0 | **+3** | · | 4곳 | $1.74B |
 | ONON ON AG | 3 | 0 | **+3** | · | 3곳 | $363.7M |
 | ANRO Alto Neuroscience | 3 | 0 | **+3** | · | 3곳 | $136.7M |
+| ADRX Adarx Pharmaceuticals | 3 | 0 | **+3** | +1 | 3곳 | $510.7M |
+| BLSM Blossomhill Therapeuti | 3 | 0 | **+3** | +1 | 3곳 | $112.2M |
 | SGI Somnigroup Internation | 3 | 0 | **+3** | · | 3곳 | $762.1M |
 | MLM Martin Marietta Matls | 3 | 0 | **+3** | · | 3곳 | $1.57B |
 | SE 씨리미티드 | 3 | 0 | **+3** | +1 | 3곳 | $1.49B |
-| SKHY SK Hynix | 3 | 0 | **+3** | +1 | 3곳 | $273.9M |
-| COF 캐피털원 | 3 | 1 | **+2** | -1 | 9곳 | $5.97B |
 
 ## 📉 편출이 몰린 종목
 
@@ -56,16 +51,16 @@ _전일(2026-12-14) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 |---|---|---|---|---|---|---|
 | GOOGL 알파벳 A | 1 | 6 | **-5** | -2 | 11곳 | $35.89B |
 | UNP 유니온퍼시픽 | 1 | 6 | **-5** | +1 | 7곳 | $2.45B |
-| RVMD 레볼루션메디슨 | 0 | 5 | **-5** | -1 | 4곳 | $2.96B |
+| RVMD 레볼루션메디슨 | 0 | 5 | **-5** | -1 | 4곳 | $2.80B |
 | CRL Charles RIV Labs Intl | 0 | 4 | **-4** | · | 3곳 | $784.9M |
+| ELV 엘리번스 | 0 | 3 | **-3** | -1 | 5곳 | $4.39B |
 | BAC 뱅크오브아메리카 | 0 | 3 | **-3** | -1 | 4곳 | $26.47B |
-| DYN Dyne Therapeutics | 0 | 3 | **-3** | -1 | 3곳 | $43.0M |
+| ORIC Oric Pharmaceuticals | 0 | 3 | **-3** | -1 | 3곳 | $74.2M |
 | ASML ASML | 0 | 3 | **-3** | -2 | 3곳 | $667.8M |
-| ISRG 인튜이티브서지컬 | 0 | 3 | **-3** | -1 | 1곳 | $29.4M |
-| SNOW 스노우플레이크 | 0 | 3 | **-3** | -2 | 1곳 | $763.3M |
+| DYN Dyne Therapeutics | 0 | 3 | **-3** | -1 | 2곳 | $28.7M |
+| ISRG 인튜이티브서지컬 | 0 | 3 | **-3** | -1 | 1곳 | $39.4M |
 | STZ 콘스텔레이션 | 0 | 3 | **-3** | -1 | 1곳 | $149.6M |
-| TPX Somnigroup Internation | 0 | 3 | **-3** | · | 0곳 | $0 |
-| V 비자 | 1 | 3 | **-2** | -1 | 9곳 | $16.71B |
+| SNOW 스노우플레이크 | 0 | 3 | **-3** | -2 | 1곳 | $763.3M |
 
 ## 📊 분기별 보유 펀드 수 추이
 
@@ -76,34 +71,34 @@ _전일(2026-12-14) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 | FTI Technipfmc | `▇█▆▆▆▆▁` | Q1 2025:15 → Q2 2025:17 → Q3 2025:13 → Q4 2025:13 → Q1 2026:13 → Q2 2026:14 → Q3 2026:2 |
 | PYPL 페이팔 | `▇██▇▆▆▁` | Q1 2025:16 → Q2 2025:17 → Q3 2025:17 → Q4 2025:16 → Q1 2026:14 → Q2 2026:14 → Q3 2026:3 |
 | BAC 뱅크오브아메리카 | `▅▇█▆▅▆▁` | Q1 2025:19 → Q2 2025:24 → Q3 2025:25 → Q4 2025:21 → Q1 2026:19 → Q2 2026:20 → Q3 2026:7 |
-| BSX 보스턴사이언티픽 | `▇▆▆█▆▇▁` | Q1 2025:19 → Q2 2025:18 → Q3 2025:17 → Q4 2025:21 → Q1 2026:18 → Q2 2026:20 → Q3 2026:7 |
 | DLTR 달러트리 | `▇█▇▆▆▅▁` | Q1 2025:15 → Q2 2025:17 → Q3 2025:16 → Q4 2025:13 → Q1 2026:13 → Q2 2026:12 → Q3 2026:3 |
-| ISRG 인튜이티브서지컬 | `▇█▇▇▇▇▁` | Q1 2025:16 → Q2 2025:18 → Q3 2025:16 → Q4 2025:17 → Q1 2026:17 → Q2 2026:17 → Q3 2026:4 |
+| AZO 오토존 | `█▇█▆▆▇▁` | Q1 2025:15 → Q2 2025:14 → Q3 2025:15 → Q4 2025:12 → Q1 2026:13 → Q2 2026:14 → Q3 2026:3 |
+| GS 골드만삭스 | `▇▇█▇▆▆▁` | Q1 2025:17 → Q2 2025:18 → Q3 2025:19 → Q4 2025:18 → Q1 2026:16 → Q2 2026:15 → Q3 2026:5 |
 
 ## 기관 TOP 20
 
 | # | 전일 | 이름 | 1년 | 증감 | 상위 보유 |
 |---|---|---|---|---|---|
-| 1 | – | Slate Path Capital | **+40.4%** | -2.1p | UNP 유니온퍼시픽, U 유니티, RIVN Rivian Automotive |
-| 2 | ▲1 | Baker Bros. Advisors | **+34.3%** | +1.9p | INCY 인사이트, ONC BeOne Medicines, RVMD 레볼루션메디슨 |
-| 3 | ▼1 | EcoR1 Capital | **+33.8%** | -2.5p | ZYME 자임웍스, ANAB 아냅티스바이오, BMY BMS |
-| 4 | – | BVF | **+23.0%** | +2.2p | RVMD 레볼루션메디슨, KYMR 카이메라, GHRS GH Research |
-| 5 | ▲5 | Vivo Capital | **+20.1%** | +6.1p | PRAX 프락시스, TRVI 트레비, ERAS 에라스카 |
-| 6 | ▼1 | Glenview Capital Management | **+19.5%** | -0.2p | GPN 글로벌페이먼츠, THC 테닛헬스케어, META 메타 |
-| 7 | ▲4 | Perceptive Advisors | **+17.6%** | +3.9p | PRAX 프락시스, AMLX Amylyx Pharmaceuticals, SYRE Spyre Therapeutics |
-| 8 | ▼1 | D1 Capital Partners | **+17.6%** | +2.4p | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
-| 9 | ▼3 | Lakewood Capital Management | **+14.3%** | -2.0p | CI 시그나, AXTA Axalta Coating SYS, ICLR Icon PUB |
-| 10 | ▼2 | Boston Partners | **+13.8%** | -1.3p | AMZN 아마존, MSFT 마이크로소프트, JPM JP모건 |
-| 11 | ▼2 | Viking Global Investors | **+13.5%** | -0.7p | TSM TSMC, V 비자, APD 에어프로덕츠 |
-| 12 | ▲3 | Rock Springs Capital Management | **+13.4%** | +1.6p | RVMD 레볼루션메디슨, TVTX 트래비어, LLY 일라이릴리 |
-| 13 | ▲6 | OrbiMed Advisors | **+12.7%** | +4.1p | EWTX 엣지와이즈, ADRX Adarx Pharmaceuticals, ELVN Enliven Therapeutics |
-| 14 | ▼2 | Empyrean Capital Partners | **+12.2%** | -1.5p | NONE Pagerduty, AER Aercap, VSAT Viasat |
+| 1 | – | Slate Path Capital | **+40.1%** | -2.4p | UNP 유니온퍼시픽, U 유니티, RIVN Rivian Automotive |
+| 2 | ▲1 | Baker Bros. Advisors | **+35.5%** | +3.1p | INCY 인사이트, ONC BeOne Medicines, RVMD 레볼루션메디슨 |
+| 3 | ▼1 | EcoR1 Capital | **+33.2%** | -3.0p | ZYME 자임웍스, ANAB 아냅티스바이오, BMY BMS |
+| 4 | – | BVF | **+22.8%** | +2.0p | RVMD 레볼루션메디슨, KYMR 카이메라, GHRS GH Research |
+| 5 | – | Glenview Capital Management | **+20.1%** | +0.4p | GPN 글로벌페이먼츠, THC 테닛헬스케어, META 메타 |
+| 6 | ▲5 | Perceptive Advisors | **+18.0%** | +4.3p | PRAX 프락시스, AMLX Amylyx Pharmaceuticals, SYRE Spyre Therapeutics |
+| 7 | – | D1 Capital Partners | **+17.9%** | +2.7p | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
+| 8 | ▲2 | Vivo Capital | **+16.4%** | +2.4p | PRAX 프락시스, TRVI 트레비, ERAS 에라스카 |
+| 9 | ▼1 | Boston Partners | **+15.3%** | +0.2p | AMZN 아마존, MSFT 마이크로소프트, JPM JP모건 |
+| 10 | ▼4 | Lakewood Capital Management | **+14.9%** | -1.3p | CI 시그나, AXTA Axalta Coating SYS, ICLR Icon PUB |
+| 11 | ▲1 | Empyrean Capital Partners | **+13.9%** | +0.1p | NONE Pagerduty, AER Aercap, VSAT Viasat |
+| 12 | ▲7 | OrbiMed Advisors | **+13.7%** | +5.0p | EWTX 엣지와이즈, ADRX Adarx Pharmaceuticals, ELVN Enliven Therapeutics |
+| 13 | ▼4 | Viking Global Investors | **+13.5%** | -0.7p | TSM TSMC, V 비자, APD 에어프로덕츠 |
+| 14 | ▲1 | Rock Springs Capital Management | **+13.4%** | +1.6p | RVMD 레볼루션메디슨, TVTX 트래비어, LLY 일라이릴리 |
 | 15 | ▼1 | Farallon Capital Management | **+11.9%** | · | WBD 워너브러더스, KVUE Kenvue |
-| 16 | ▼3 | Ariel Investments | **+10.1%** | -1.9p | MSGE Madison Square Garden, AMG Affiliated Managers, CRL Charles RIV Labs Intl |
-| 17 | ▼1 | Fundsmith | **+8.6%** | -2.1p | WAT Waters, V 비자, MA 마스터카드 |
-| 18 | NEW | Deep Track Capital | **+8.1%** | · | GH 가던트헬스, BMRN Biomarin Pharmaceutica, IMVT 이뮤노반트 |
-| 19 | ▼2 | Gates Capital Management | **+7.5%** | -1.6p | HYG 하이일드채권, TIC TIC Solutions, PNR Pentair |
-| 20 | – | First Eagle Investment Management | **+7.0%** | -1.0p | GOOG 알파벳 C, BDX 벡톤디킨슨, META 메타 |
+| 16 | ▼3 | Ariel Investments | **+10.7%** | -1.4p | MSGE Madison Square Garden, AMG Affiliated Managers, CRL Charles RIV Labs Intl |
+| 17 | NEW | Deep Track Capital | **+9.2%** | · | GH 가던트헬스, BMRN Biomarin Pharmaceutica, IMVT 이뮤노반트 |
+| 18 | ▼2 | Fundsmith | **+9.1%** | -1.7p | WAT Waters, V 비자, MA 마스터카드 |
+| 19 | ▼2 | Gates Capital Management | **+8.2%** | -0.9p | HYG 하이일드채권, TIC TIC Solutions, PNR Pentair |
+| 20 | – | First Eagle Investment Management | **+7.7%** | -0.2p | GOOG 알파벳 C, BDX 벡톤디킨슨, META 메타 |
 
 ## 유명인 TOP 20
 
