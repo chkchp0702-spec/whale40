@@ -1,17 +1,12 @@
-# 고래 40 · 2026-12-19
+# 고래 40 · 2026-12-20
 
 1년 수익률 기준 기관 TOP 20 + 유명인 TOP 20
 
-_전일(2026-12-18) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · NEW 신규 진입_
+_전일(2026-12-19) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · NEW 신규 진입_
 
 ## 🔔 새로 올라온 13F
 
 최근 새 공시 없음. 13F는 분기마다(2·5·8·11월 중순) 몰려서 올라옵니다.
-
-## 🔄 TOP 20 변동
-
-- 기관 진입: Fundsmith, Tudor Investment
-- 기관 이탈: Deep Track Capital, Point72 Asset Management
 
 ## 🤝 여러 곳이 함께 보유한 종목
 
@@ -84,51 +79,51 @@ _전일(2026-12-18) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 
 | # | 전일 | 이름 | 1년 | 증감 | 상위 보유 |
 |---|---|---|---|---|---|
-| 1 | – | Slate Path Capital | **+44.6%** | +1.3p | UNP 유니온퍼시픽, U 유니티, RIVN Rivian Automotive |
-| 2 | ▲1 | EcoR1 Capital | **+31.5%** | -5.4p | ZYME 자임웍스, ANAB 아냅티스바이오, BMY BMS |
-| 3 | ▼1 | Baker Bros. Advisors | **+31.1%** | -9.8p | INCY 인사이트, ONC BeOne Medicines, RVMD 레볼루션메디슨 |
-| 4 | – | BVF | **+26.4%** | -7.3p | RVMD 레볼루션메디슨, KYMR 카이메라, GHRS GH Research |
-| 5 | ▲2 | Glenview Capital Management | **+25.7%** | +1.3p | GPN 글로벌페이먼츠, THC 테닛헬스케어, META 메타 |
-| 6 | ▲2 | D1 Capital Partners | **+22.1%** | +0.5p | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
-| 7 | ▲3 | Boston Partners | **+18.7%** | +0.1p | AMZN 아마존, MSFT 마이크로소프트, JPM JP모건 |
-| 8 | ▼2 | Vivo Capital | **+18.4%** | -7.1p | PRAX 프락시스, TRVI 트레비, ERAS 에라스카 |
-| 9 | ▲2 | Lakewood Capital Management | **+18.1%** | +1.4p | CI 시그나, AXTA Axalta Coating SYS, ICLR Icon PUB |
-| 10 | ▼5 | Perceptive Advisors | **+18.1%** | -8.7p | PRAX 프락시스, AMLX Amylyx Pharmaceuticals, SYRE Spyre Therapeutics |
-| 11 | ▲3 | Viking Global Investors | **+15.8%** | +1.1p | TSM TSMC, V 비자, APD 에어프로덕츠 |
-| 12 | – | Light Street Capital | **+15.6%** | -1.1p | TSM TSMC, AMD AMD, AVGO 브로드컴 |
-| 13 | ▲3 | Empyrean Capital Partners | **+14.3%** | +0.4p | NONE Pagerduty, AER Aercap, VSAT Viasat |
-| 14 | ▲3 | Ariel Investments | **+13.2%** | +0.7p | MSGE Madison Square Garden, AMG Affiliated Managers, CRL Charles RIV Labs Intl |
-| 15 | ▼6 | OrbiMed Advisors | **+12.5%** | -7.5p | EWTX 엣지와이즈, ADRX Adarx Pharmaceuticals, ELVN Enliven Therapeutics |
-| 16 | NEW | Fundsmith | **+12.2%** | · | WAT Waters, V 비자, MA 마스터카드 |
-| 17 | ▲2 | Farallon Capital Management | **+11.9%** | · | WBD 워너브러더스, KVUE Kenvue |
-| 18 | ▼5 | Rock Springs Capital Management | **+11.7%** | -4.4p | RVMD 레볼루션메디슨, TVTX 트래비어, LLY 일라이릴리 |
-| 19 | NEW | Tudor Investment | **+11.1%** | · | QQQ 나스닥100 ETF, IWM 러셀2000 ETF, SPY S&P500 ETF |
-| 20 | ▼2 | D. E. Shaw | **+10.9%** | -1.7p | SPY S&P500 ETF, NONE Nebius N.V, NVDA 엔비디아 |
+| 1 | – | Slate Path Capital | **+44.6%** | · | UNP 유니온퍼시픽, U 유니티, RIVN Rivian Automotive |
+| 2 | – | EcoR1 Capital | **+31.5%** | · | ZYME 자임웍스, ANAB 아냅티스바이오, BMY BMS |
+| 3 | – | Baker Bros. Advisors | **+31.1%** | · | INCY 인사이트, ONC BeOne Medicines, RVMD 레볼루션메디슨 |
+| 4 | – | BVF | **+26.4%** | · | RVMD 레볼루션메디슨, KYMR 카이메라, GHRS GH Research |
+| 5 | – | Glenview Capital Management | **+25.7%** | · | GPN 글로벌페이먼츠, THC 테닛헬스케어, META 메타 |
+| 6 | – | D1 Capital Partners | **+22.1%** | · | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
+| 7 | – | Boston Partners | **+18.7%** | · | AMZN 아마존, MSFT 마이크로소프트, JPM JP모건 |
+| 8 | – | Vivo Capital | **+18.4%** | · | PRAX 프락시스, TRVI 트레비, ERAS 에라스카 |
+| 9 | – | Lakewood Capital Management | **+18.1%** | · | CI 시그나, AXTA Axalta Coating SYS, ICLR Icon PUB |
+| 10 | – | Perceptive Advisors | **+18.1%** | · | PRAX 프락시스, AMLX Amylyx Pharmaceuticals, SYRE Spyre Therapeutics |
+| 11 | – | Viking Global Investors | **+15.8%** | · | TSM TSMC, V 비자, APD 에어프로덕츠 |
+| 12 | – | Light Street Capital | **+15.6%** | · | TSM TSMC, AMD AMD, AVGO 브로드컴 |
+| 13 | – | Empyrean Capital Partners | **+14.3%** | · | NONE Pagerduty, AER Aercap, VSAT Viasat |
+| 14 | – | Ariel Investments | **+13.2%** | · | MSGE Madison Square Garden, AMG Affiliated Managers, CRL Charles RIV Labs Intl |
+| 15 | – | OrbiMed Advisors | **+12.5%** | · | EWTX 엣지와이즈, ADRX Adarx Pharmaceuticals, ELVN Enliven Therapeutics |
+| 16 | – | Fundsmith | **+12.2%** | · | WAT Waters, V 비자, MA 마스터카드 |
+| 17 | – | Farallon Capital Management | **+11.9%** | · | WBD 워너브러더스, KVUE Kenvue |
+| 18 | – | Rock Springs Capital Management | **+11.7%** | · | RVMD 레볼루션메디슨, TVTX 트래비어, LLY 일라이릴리 |
+| 19 | – | Tudor Investment | **+11.2%** | · | QQQ 나스닥100 ETF, IWM 러셀2000 ETF, SPY S&P500 ETF |
+| 20 | – | D. E. Shaw | **+10.9%** | +0.1p | SPY S&P500 ETF, NONE Nebius N.V, NVDA 엔비디아 |
 
 ## 유명인 TOP 20
 
 | # | 전일 | 이름 | 1년 | 증감 | 상위 보유 |
 |---|---|---|---|---|---|
-| 1 | – | 폴 힐랄 | **+56.1%** | +4.6p | DLTR 달러트리 |
-| 2 | – | 키스 마이스터 | **+22.4%** | +0.8p | WGS 진디엑스, VST Vistra, VSTS 베스티스 |
-| 3 | – | 댄 선드하임 | **+22.1%** | +0.5p | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
-| 4 | – | 퀜틴 코피 | **+21.5%** | +1.1p | AZTA Azenta, CNC Centene |
-| 5 | ▲1 | 노버트 로우 | **+20.4%** | +2.4p | BRK-A Berkshire Hathaway, CROX Crocs, PDD 핀둬둬 |
-| 6 | ▲1 | 폴 싱어 | **+19.9%** | +2.9p | PSX 필립스66, TFPM 트리플플래그, QQQ 나스닥100 ETF |
-| 7 | ▼2 | 알렉스 데너 | **+18.6%** | +0.5p | INVA 이노비바, IRWD 아이언우드, AMRN 아마린 |
-| 8 | ▲1 | 팻 도시 | **+17.5%** | +3.0p | VEEV Veeva SYS, APP 앱러빈, META 메타 |
-| 9 | ▼1 | 안드레아스 할보르센 | **+15.8%** | +1.1p | TSM TSMC, V 비자, APD 에어프로덕츠 |
-| 10 | ▲2 | 빌 밀러 | **+13.6%** | +1.9p | NBR 네이버스, GTN 그레이미디어, CRGY Crescent Energy |
-| 11 | – | 넬슨 펠츠 | **+12.7%** | +0.5p | GE GE, SOLV Solventum, GEHC GE HealthCare Technolo |
-| 12 | ▲2 | 폴 튜더 존스 | **+11.1%** | +1.8p | QQQ 나스닥100 ETF, IWM 러셀2000 ETF, SPY S&P500 ETF |
-| 13 | – | 스티브 코언 | **+10.6%** | -0.8p | NONE Nebius N.V, SPY S&P500 ETF, AMZN 아마존 |
-| 14 | ▲1 | 제프 스미스 | **+10.5%** | +1.5p | IJH Ishares, QRVO Qorvo, KVUE Kenvue |
-| 15 | ▲1 | 리루 | **+9.6%** | +0.8p | PDD 핀둬둬, GOOGL 알파벳 A, GOOG 알파벳 C |
-| 16 | ▼6 | 스탠리 드러켄밀러 | **+9.2%** | -3.2p | NTRA 나테라, STX 씨게이트, AMZN 아마존 |
-| 17 | ▲1 | 크리스 혼 | **+8.3%** | +0.6p | GE GE, V 비자, MCO 무디스 |
-| 18 | ▲1 | 세스 클라만 | **+8.0%** | +0.8p | AMZN 아마존, ELV 엘리번스, QSR Restaurant Brands Intl |
-| 19 | ▼2 | 리 에인슬리 | **+7.5%** | -0.5p | NVDA 엔비디아, MSFT 마이크로소프트, META 메타 |
-| 20 | – | 조엘 그린블랫 | **+7.5%** | +0.3p | SPY S&P500 ETF, AAPL 애플, NVDA 엔비디아 |
+| 1 | – | 폴 힐랄 | **+56.1%** | · | DLTR 달러트리 |
+| 2 | – | 키스 마이스터 | **+22.4%** | · | WGS 진디엑스, VST Vistra, VSTS 베스티스 |
+| 3 | – | 댄 선드하임 | **+22.1%** | · | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
+| 4 | – | 퀜틴 코피 | **+21.5%** | · | AZTA Azenta, CNC Centene |
+| 5 | – | 노버트 로우 | **+20.4%** | · | BRK-A Berkshire Hathaway, CROX Crocs, PDD 핀둬둬 |
+| 6 | – | 폴 싱어 | **+19.9%** | · | PSX 필립스66, TFPM 트리플플래그, QQQ 나스닥100 ETF |
+| 7 | – | 알렉스 데너 | **+18.6%** | · | INVA 이노비바, IRWD 아이언우드, AMRN 아마린 |
+| 8 | – | 팻 도시 | **+17.5%** | · | VEEV Veeva SYS, APP 앱러빈, META 메타 |
+| 9 | – | 안드레아스 할보르센 | **+15.8%** | · | TSM TSMC, V 비자, APD 에어프로덕츠 |
+| 10 | – | 빌 밀러 | **+13.6%** | · | NBR 네이버스, GTN 그레이미디어, CRGY Crescent Energy |
+| 11 | – | 넬슨 펠츠 | **+12.7%** | · | GE GE, SOLV Solventum, GEHC GE HealthCare Technolo |
+| 12 | – | 폴 튜더 존스 | **+11.2%** | · | QQQ 나스닥100 ETF, IWM 러셀2000 ETF, SPY S&P500 ETF |
+| 13 | – | 스티브 코언 | **+10.6%** | +0.1p | NONE Nebius N.V, SPY S&P500 ETF, AMZN 아마존 |
+| 14 | – | 제프 스미스 | **+10.5%** | · | IJH Ishares, QRVO Qorvo, KVUE Kenvue |
+| 15 | – | 리루 | **+9.6%** | · | PDD 핀둬둬, GOOGL 알파벳 A, GOOG 알파벳 C |
+| 16 | – | 스탠리 드러켄밀러 | **+9.2%** | · | NTRA 나테라, STX 씨게이트, AMZN 아마존 |
+| 17 | – | 크리스 혼 | **+8.3%** | · | GE GE, V 비자, MCO 무디스 |
+| 18 | – | 세스 클라만 | **+8.0%** | · | AMZN 아마존, ELV 엘리번스, QSR Restaurant Brands Intl |
+| 19 | ▲1 | 조엘 그린블랫 | **+7.7%** | +0.2p | SPY S&P500 ETF, AAPL 애플, NVDA 엔비디아 |
+| 20 | ▼1 | 리 에인슬리 | **+7.5%** | · | NVDA 엔비디아, MSFT 마이크로소프트, META 메타 |
 
 ---
 
@@ -686,7 +681,7 @@ Q3 2026 · 8종목 · 총 $2.60B · 공시 2026-09-30
 | IVZ Invesco | **-82.8%** | 0.33% | 1,625,472 → 280,000 |
 | FERG Ferguson Enterprises | **-21.3%** | 7.33% | 1,086,357 → 855,015 |
 
-## 12위 폴 튜더 존스  `1Y +11.1%`
+## 12위 폴 튜더 존스  `1Y +11.2%`
 Q3 2026 · 2225종목 · 총 $76.62B · 공시 2026-09-30
 
 **✨ 신규 편입**
@@ -1020,85 +1015,7 @@ Q3 2026 · 21종목 · 총 $5.05B · 공시 2026-09-30
 | UNP 유니온퍼시픽 | **-32.9%** | 4.29% | 1,185,395 → 795,395 |
 | MOH Molina Healthcare | **-29.0%** | 1.68% | 633,609 → 449,609 |
 
-## 19위 리 에인슬리  `1Y +7.5%`
-Q3 2026 · 500종목 · 총 $12.82B · 공시 2026-09-30
-
-**✨ 신규 편입**
-
-| 종목 | 비중 | 주식수 | 평가액 |
-|---|---|---|---|
-| DHR 다나허 | **3.82%** | 2,213,027 | $490.3M |
-| GFL GFL Environmental | **2.95%** | 9,042,745 | $378.2M |
-| MLM Martin Marietta Matls | **2.56%** | 682,686 | $327.6M |
-| MDLN Medline | **1.91%** | 7,040,804 | $244.3M |
-| ELS Equity Lifestyle Prope | **1.84%** | 4,040,173 | $235.7M |
-| TMO 써모피셔 | **1.57%** | 297,568 | $200.9M |
-| A Agilent Technologies | **1.01%** | 748,829 | $129.0M |
-| LPX 루이지애나퍼시픽 | **1.00%** | 1,976,230 | $127.6M |
-| HWM Howmet Aerospace | **0.64%** | 360,000 | $81.4M |
-| TXG 10X Genomics | **0.38%** | 538,008 | $48.6M |
-| MAIR Madison AIR Solutions | **0.13%** | 661,730 | $16.3M |
-| GOOGL 알파벳 A | **0.05%** | 19,566 | $6.7M |
-| COST 코스트코 | **0.04%** | 5,082 | $4.6M |
-| PG 프록터앤드갬블 | **0.03%** | 29,623 | $4.3M |
-| GS 골드만삭스 | **0.03%** | 4,476 | $4.0M |
-| C 씨티그룹 | **0.03%** | 29,270 | $3.8M |
-| BAC 뱅크오브아메리카 | **0.03%** | 69,119 | $3.8M |
-| PH Parker-hannifin | **0.02%** | 3,313 | $3.2M |
-| ELF E L F Beauty | **0.02%** | 30,994 | $3.1M |
-| ADBE 어도비 | **0.02%** | 12,945 | $3.1M |
-
-**➕ 늘린 종목**
-
-| 종목 | 증가율 | 비중 | 주식수 (직전→현재) |
-|---|---|---|---|
-| NVDA 엔비디아 | **+20.9%** | 6.59% | 3,056,784 → 3,697,096 |
-| MSFT 마이크로소프트 | **+86.8%** | 6.22% | 832,377 → 1,555,188 |
-| META 메타 | **+36.4%** | 5.90% | 764,041 → 1,042,347 |
-| NU 누홀딩스 | **+6.3%** | 5.21% | 49,599,701 → 52,718,732 |
-| GOOG 알파벳 C | **+35.5%** | 5.19% | 1,442,118 → 1,953,616 |
-| INTC 인텔 | **+41.0%** | 4.85% | 3,668,855 → 5,171,793 |
-| AMZN 아마존 | **+20.8%** | 4.74% | 2,020,894 → 2,440,844 |
-| TSM TSMC | **+41.2%** | 3.58% | 711,757 → 1,005,351 |
-| PM 필립모리스 | **+27.5%** | 2.76% | 1,457,059 → 1,857,385 |
-| INSM 인스메드 | **+17.2%** | 2.25% | 2,150,762 → 2,521,754 |
-| MNST 몬스터 | **+145.9%** | 2.10% | 2,630,260 → 6,468,025 |
-| SHW 셔윈윌리엄스 | **+29.6%** | 1.88% | 575,013 → 745,108 |
-| CPT Camden Ppty | **+39.3%** | 1.79% | 1,707,280 → 2,378,245 |
-| CVNA 카바나 | **+21.9%** | 1.57% | 2,638,673 → 3,215,478 |
-| VOYA Voya Financial | **+33.4%** | 1.30% | 1,324,081 → 1,765,908 |
-| MIR Mirion Technologies | **+120.3%** | 1.27% | 5,245,039 → 11,555,090 |
-| LITE Lumentum | **+14314.1%** | 1.13% | 1,032 → 148,753 |
-| MANE Veradermics | **+19.2%** | 0.89% | 789,980 → 941,846 |
-| STX 씨게이트 | **+9756.4%** | 0.86% | 1,210 → 119,262 |
-| BLTE Belite BIO | **+53.9%** | 0.81% | 396,311 → 609,906 |
-
-**➖ 줄인 종목**
-
-| 종목 | 감소율 | 비중 | 주식수 (직전→현재) |
-|---|---|---|---|
-| WVE Wave Life Sciences | **-5.4%** | 0.28% | 10,278,115 → 9,720,563 |
-| GFL.TO GFL Environmental *(전량매도)* | **-100.0%** | 0.00% | 10,202,931 → 0 |
-| BSX 보스턴사이언티픽 | **-99.9%** | 0.00% | 5,937,553 → 5,101 |
-| COMP Compass *(전량매도)* | **-100.0%** | 0.00% | 5,912,783 → 0 |
-| RCKT Rocket Pharmaceuticals | **-2.1%** | 0.08% | 3,923,963 → 3,839,663 |
-| NAMS Newamsterdam Pharma | **-43.2%** | 0.35% | 3,267,802 → 1,855,630 |
-| FLR Fluor | **-32.1%** | 0.73% | 2,863,657 → 1,943,147 |
-| ROIV Roivant Sciences | **-18.4%** | 0.66% | 2,829,024 → 2,307,799 |
-| KO 코카콜라 | **-98.7%** | 0.02% | 2,006,974 → 25,732 |
-| RGEN Repligen | **-28.6%** | 2.13% | 1,984,554 → 1,417,489 |
-| SWX Southwest GAS *(전량매도)* | **-100.0%** | 0.00% | 1,889,558 → 0 |
-| NVO Novo-nordisk A S *(전량매도)* | **-100.0%** | 0.00% | 1,653,872 → 0 |
-| PCVX Vaxcyte | **-15.7%** | 0.60% | 1,613,242 → 1,360,031 |
-| RTX RTX | **-26.4%** | 1.65% | 1,550,533 → 1,141,687 |
-| DKS Dicks Sporting Goods *(전량매도)* | **-100.0%** | 0.00% | 1,473,873 → 0 |
-| COF 캐피털원 | **-78.0%** | 0.46% | 1,384,692 → 305,009 |
-| NTRA 나테라 | **-46.6%** | 2.34% | 1,356,663 → 724,344 |
-| PFGC Performance Food *(전량매도)* | **-100.0%** | 0.00% | 1,261,179 → 0 |
-| ALAB 아스테라랩스 | **-99.7%** | 0.01% | 1,067,215 → 3,029 |
-| COTY Coty *(전량매도)* | **-100.0%** | 0.00% | 1,005,317 → 0 |
-
-## 20위 조엘 그린블랫  `1Y +7.5%`
+## 19위 조엘 그린블랫  `1Y +7.7%`
 Q3 2026 · 1861종목 · 총 $50.72B · 공시 2026-09-30
 
 **✨ 신규 편입**
@@ -1175,6 +1092,84 @@ Q3 2026 · 1861종목 · 총 $50.72B · 공시 2026-09-30
 | TDC Teradata | **-29.8%** | 0.06% | 1,574,768 → 1,105,088 |
 | PATH Uipath | **-42.6%** | 0.02% | 1,549,973 → 889,420 |
 | WTRG Essential Utils | **-10.8%** | 0.10% | 1,443,959 → 1,287,804 |
+
+## 20위 리 에인슬리  `1Y +7.5%`
+Q3 2026 · 500종목 · 총 $12.82B · 공시 2026-09-30
+
+**✨ 신규 편입**
+
+| 종목 | 비중 | 주식수 | 평가액 |
+|---|---|---|---|
+| DHR 다나허 | **3.82%** | 2,213,027 | $490.3M |
+| GFL GFL Environmental | **2.95%** | 9,042,745 | $378.2M |
+| MLM Martin Marietta Matls | **2.56%** | 682,686 | $327.6M |
+| MDLN Medline | **1.91%** | 7,040,804 | $244.3M |
+| ELS Equity Lifestyle Prope | **1.84%** | 4,040,173 | $235.7M |
+| TMO 써모피셔 | **1.57%** | 297,568 | $200.9M |
+| A Agilent Technologies | **1.01%** | 748,829 | $129.0M |
+| LPX 루이지애나퍼시픽 | **1.00%** | 1,976,230 | $127.6M |
+| HWM Howmet Aerospace | **0.64%** | 360,000 | $81.4M |
+| TXG 10X Genomics | **0.38%** | 538,008 | $48.6M |
+| MAIR Madison AIR Solutions | **0.13%** | 661,730 | $16.3M |
+| GOOGL 알파벳 A | **0.05%** | 19,566 | $6.7M |
+| COST 코스트코 | **0.04%** | 5,082 | $4.6M |
+| PG 프록터앤드갬블 | **0.03%** | 29,623 | $4.3M |
+| GS 골드만삭스 | **0.03%** | 4,476 | $4.0M |
+| C 씨티그룹 | **0.03%** | 29,270 | $3.8M |
+| BAC 뱅크오브아메리카 | **0.03%** | 69,119 | $3.8M |
+| PH Parker-hannifin | **0.02%** | 3,313 | $3.2M |
+| ELF E L F Beauty | **0.02%** | 30,994 | $3.1M |
+| ADBE 어도비 | **0.02%** | 12,945 | $3.1M |
+
+**➕ 늘린 종목**
+
+| 종목 | 증가율 | 비중 | 주식수 (직전→현재) |
+|---|---|---|---|
+| NVDA 엔비디아 | **+20.9%** | 6.59% | 3,056,784 → 3,697,096 |
+| MSFT 마이크로소프트 | **+86.8%** | 6.22% | 832,377 → 1,555,188 |
+| META 메타 | **+36.4%** | 5.90% | 764,041 → 1,042,347 |
+| NU 누홀딩스 | **+6.3%** | 5.21% | 49,599,701 → 52,718,732 |
+| GOOG 알파벳 C | **+35.5%** | 5.19% | 1,442,118 → 1,953,616 |
+| INTC 인텔 | **+41.0%** | 4.85% | 3,668,855 → 5,171,793 |
+| AMZN 아마존 | **+20.8%** | 4.74% | 2,020,894 → 2,440,844 |
+| TSM TSMC | **+41.2%** | 3.58% | 711,757 → 1,005,351 |
+| PM 필립모리스 | **+27.5%** | 2.76% | 1,457,059 → 1,857,385 |
+| INSM 인스메드 | **+17.2%** | 2.25% | 2,150,762 → 2,521,754 |
+| MNST 몬스터 | **+145.9%** | 2.10% | 2,630,260 → 6,468,025 |
+| SHW 셔윈윌리엄스 | **+29.6%** | 1.88% | 575,013 → 745,108 |
+| CPT Camden Ppty | **+39.3%** | 1.79% | 1,707,280 → 2,378,245 |
+| CVNA 카바나 | **+21.9%** | 1.57% | 2,638,673 → 3,215,478 |
+| VOYA Voya Financial | **+33.4%** | 1.30% | 1,324,081 → 1,765,908 |
+| MIR Mirion Technologies | **+120.3%** | 1.27% | 5,245,039 → 11,555,090 |
+| LITE Lumentum | **+14314.1%** | 1.13% | 1,032 → 148,753 |
+| MANE Veradermics | **+19.2%** | 0.89% | 789,980 → 941,846 |
+| STX 씨게이트 | **+9756.4%** | 0.86% | 1,210 → 119,262 |
+| BLTE Belite BIO | **+53.9%** | 0.81% | 396,311 → 609,906 |
+
+**➖ 줄인 종목**
+
+| 종목 | 감소율 | 비중 | 주식수 (직전→현재) |
+|---|---|---|---|
+| WVE Wave Life Sciences | **-5.4%** | 0.28% | 10,278,115 → 9,720,563 |
+| GFL.TO GFL Environmental *(전량매도)* | **-100.0%** | 0.00% | 10,202,931 → 0 |
+| BSX 보스턴사이언티픽 | **-99.9%** | 0.00% | 5,937,553 → 5,101 |
+| COMP Compass *(전량매도)* | **-100.0%** | 0.00% | 5,912,783 → 0 |
+| RCKT Rocket Pharmaceuticals | **-2.1%** | 0.08% | 3,923,963 → 3,839,663 |
+| NAMS Newamsterdam Pharma | **-43.2%** | 0.35% | 3,267,802 → 1,855,630 |
+| FLR Fluor | **-32.1%** | 0.73% | 2,863,657 → 1,943,147 |
+| ROIV Roivant Sciences | **-18.4%** | 0.66% | 2,829,024 → 2,307,799 |
+| KO 코카콜라 | **-98.7%** | 0.02% | 2,006,974 → 25,732 |
+| RGEN Repligen | **-28.6%** | 2.13% | 1,984,554 → 1,417,489 |
+| SWX Southwest GAS *(전량매도)* | **-100.0%** | 0.00% | 1,889,558 → 0 |
+| NVO Novo-nordisk A S *(전량매도)* | **-100.0%** | 0.00% | 1,653,872 → 0 |
+| PCVX Vaxcyte | **-15.7%** | 0.60% | 1,613,242 → 1,360,031 |
+| RTX RTX | **-26.4%** | 1.65% | 1,550,533 → 1,141,687 |
+| DKS Dicks Sporting Goods *(전량매도)* | **-100.0%** | 0.00% | 1,473,873 → 0 |
+| COF 캐피털원 | **-78.0%** | 0.46% | 1,384,692 → 305,009 |
+| NTRA 나테라 | **-46.6%** | 2.34% | 1,356,663 → 724,344 |
+| PFGC Performance Food *(전량매도)* | **-100.0%** | 0.00% | 1,261,179 → 0 |
+| ALAB 아스테라랩스 | **-99.7%** | 0.01% | 1,067,215 → 3,029 |
+| COTY Coty *(전량매도)* | **-100.0%** | 0.00% | 1,005,317 → 0 |
 
 ---
 
