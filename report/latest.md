@@ -1,8 +1,8 @@
-# 고래 40 · 2026-12-20
+# 고래 40 · 2026-12-21
 
 1년 수익률 기준 기관 TOP 20 + 유명인 TOP 20
 
-_전일(2026-12-19) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · NEW 신규 진입_
+_전일(2026-12-20) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · NEW 신규 진입_
 
 ## 🔔 새로 올라온 13F
 
@@ -98,7 +98,7 @@ _전일(2026-12-19) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 | 17 | – | Farallon Capital Management | **+11.9%** | · | WBD 워너브러더스, KVUE Kenvue |
 | 18 | – | Rock Springs Capital Management | **+11.7%** | · | RVMD 레볼루션메디슨, TVTX 트래비어, LLY 일라이릴리 |
 | 19 | – | Tudor Investment | **+11.2%** | · | QQQ 나스닥100 ETF, IWM 러셀2000 ETF, SPY S&P500 ETF |
-| 20 | – | D. E. Shaw | **+10.9%** | +0.1p | SPY S&P500 ETF, NONE Nebius N.V, NVDA 엔비디아 |
+| 20 | – | D. E. Shaw | **+10.9%** | · | SPY S&P500 ETF, NONE Nebius N.V, NVDA 엔비디아 |
 
 ## 유명인 TOP 20
 
@@ -116,14 +116,14 @@ _전일(2026-12-19) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 | 10 | – | 빌 밀러 | **+13.6%** | · | NBR 네이버스, GTN 그레이미디어, CRGY Crescent Energy |
 | 11 | – | 넬슨 펠츠 | **+12.7%** | · | GE GE, SOLV Solventum, GEHC GE HealthCare Technolo |
 | 12 | – | 폴 튜더 존스 | **+11.2%** | · | QQQ 나스닥100 ETF, IWM 러셀2000 ETF, SPY S&P500 ETF |
-| 13 | – | 스티브 코언 | **+10.6%** | +0.1p | NONE Nebius N.V, SPY S&P500 ETF, AMZN 아마존 |
+| 13 | – | 스티브 코언 | **+10.6%** | · | NONE Nebius N.V, SPY S&P500 ETF, AMZN 아마존 |
 | 14 | – | 제프 스미스 | **+10.5%** | · | IJH Ishares, QRVO Qorvo, KVUE Kenvue |
 | 15 | – | 리루 | **+9.6%** | · | PDD 핀둬둬, GOOGL 알파벳 A, GOOG 알파벳 C |
 | 16 | – | 스탠리 드러켄밀러 | **+9.2%** | · | NTRA 나테라, STX 씨게이트, AMZN 아마존 |
 | 17 | – | 크리스 혼 | **+8.3%** | · | GE GE, V 비자, MCO 무디스 |
 | 18 | – | 세스 클라만 | **+8.0%** | · | AMZN 아마존, ELV 엘리번스, QSR Restaurant Brands Intl |
-| 19 | ▲1 | 조엘 그린블랫 | **+7.7%** | +0.2p | SPY S&P500 ETF, AAPL 애플, NVDA 엔비디아 |
-| 20 | ▼1 | 리 에인슬리 | **+7.5%** | · | NVDA 엔비디아, MSFT 마이크로소프트, META 메타 |
+| 19 | – | 조엘 그린블랫 | **+7.7%** | · | SPY S&P500 ETF, AAPL 애플, NVDA 엔비디아 |
+| 20 | – | 리 에인슬리 | **+7.5%** | · | NVDA 엔비디아, MSFT 마이크로소프트, META 메타 |
 
 ---
 
