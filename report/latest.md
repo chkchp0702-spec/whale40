@@ -1,37 +1,32 @@
-# 고래 40 · 2026-12-26
+# 고래 40 · 2026-12-27
 
 1년 수익률 기준 기관 TOP 20 + 유명인 TOP 20
 
-_전일(2026-12-25) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · NEW 신규 진입_
+_전일(2026-12-26) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · NEW 신규 진입_
 
 ## 🔔 새로 올라온 13F
 
 최근 새 공시 없음. 13F는 분기마다(2·5·8·11월 중순) 몰려서 올라옵니다.
 
-## 🔄 TOP 20 변동
-
-- 기관 진입: Rock Springs Capital Management
-- 기관 이탈: Ruane, Cunniff & Goldfarb
-
 ## 🤝 여러 곳이 함께 보유한 종목
 
 | 종목 | 보유 | 전일 | 합계 주식수 | 합계 평가액 | 편입 | 편출 |
 |---|---|---|---|---|---|---|
-| META 메타 | 12곳 | -2 | 16,273,917 | $11.80B | 5 | 6 |
-| AMZN 아마존 | 10곳 | -1 | 49,876,450 | $12.43B | 7 | 2 |
-| GOOGL 알파벳 A | 9곳 | -2 | 99,218,601 | $34.14B | 2 | 4 |
-| TSM TSMC | 8곳 | -2 | 14,416,466 | $6.58B | 3 | 3 |
-| GOOG 알파벳 C | 7곳 | -1 | 60,858,098 | $20.74B | 1 | 2 |
-| V 비자 | 7곳 | -1 | 45,686,877 | $16.42B | 1 | 2 |
-| MSFT 마이크로소프트 | 7곳 | -1 | 23,053,164 | $11.83B | 2 | 4 |
-| COF 캐피털원 | 6곳 | -2 | 16,075,829 | $3.10B | 3 | 0 |
+| META 메타 | 12곳 | · | 16,273,917 | $11.80B | 5 | 6 |
+| AMZN 아마존 | 10곳 | · | 49,876,450 | $12.43B | 7 | 2 |
+| GOOGL 알파벳 A | 9곳 | · | 99,218,601 | $34.14B | 2 | 4 |
+| TSM TSMC | 8곳 | · | 14,416,466 | $6.58B | 3 | 3 |
+| GOOG 알파벳 C | 7곳 | · | 60,858,098 | $20.74B | 1 | 2 |
+| V 비자 | 7곳 | · | 45,686,877 | $16.42B | 1 | 2 |
+| MSFT 마이크로소프트 | 7곳 | · | 23,053,164 | $11.83B | 2 | 4 |
+| COF 캐피털원 | 6곳 | · | 16,075,829 | $3.10B | 3 | 0 |
 | DIS 디즈니 | 6곳 | · | 28,958,237 | $3.04B | 1 | 2 |
-| BKNG 부킹홀딩스 | 5곳 | -1 | 33,943,064 | $5.53B | 3 | 1 |
+| BKNG 부킹홀딩스 | 5곳 | · | 33,943,064 | $5.53B | 3 | 1 |
 | DHR 다나허 | 5곳 | · | 15,254,674 | $3.38B | 3 | 3 |
-| ORCL 오라클 | 5곳 | -1 | 15,071,878 | $2.07B | 4 | 1 |
+| ORCL 오라클 | 5곳 | · | 15,071,878 | $2.07B | 4 | 1 |
 | WAT Waters | 5곳 | · | 4,020,100 | $1.77B | 2 | 2 |
-| CPNG Coupang | 5곳 | -1 | 93,138,805 | $1.29B | 1 | 2 |
-| UNP 유니온퍼시픽 | 5곳 | -1 | 3,524,529 | $959.1M | 0 | 6 |
+| CPNG Coupang | 5곳 | · | 93,138,805 | $1.29B | 1 | 2 |
+| UNP 유니온퍼시픽 | 5곳 | · | 3,524,529 | $959.1M | 0 | 6 |
 
 ## 📈 편입이 몰린 종목
 
@@ -40,29 +35,29 @@ _전일(2026-12-25) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 | AMZN 아마존 | 7 | 2 | **+5** | · | 10곳 | $12.43B |
 | SGI Somnigroup Internation | 4 | 0 | **+4** | · | 4곳 | $823.8M |
 | SKHY SK Hynix | 4 | 0 | **+4** | · | 4곳 | $597.5M |
-| COF 캐피털원 | 3 | 0 | **+3** | +1 | 6곳 | $3.10B |
-| ORCL 오라클 | 4 | 1 | **+3** | +1 | 5곳 | $2.07B |
+| COF 캐피털원 | 3 | 0 | **+3** | · | 6곳 | $3.10B |
+| ORCL 오라클 | 4 | 1 | **+3** | · | 5곳 | $2.07B |
 | UBER 우버 | 3 | 0 | **+3** | · | 4곳 | $1.74B |
 | APP 앱러빈 | 3 | 0 | **+3** | · | 4곳 | $642.5M |
 | SPGI S&P글로벌 | 3 | 0 | **+3** | · | 4곳 | $6.15B |
 | ANRO Alto Neuroscience | 3 | 0 | **+3** | · | 3곳 | $136.7M |
 | MLM Martin Marietta Matls | 3 | 0 | **+3** | · | 3곳 | $1.57B |
-| SE 씨리미티드 | 3 | 0 | **+3** | -1 | 3곳 | $1.10B |
+| SE 씨리미티드 | 3 | 0 | **+3** | · | 3곳 | $1.10B |
 | APO 아폴로 | 3 | 1 | **+2** | · | 5곳 | $877.5M |
 
 ## 📉 편출이 몰린 종목
 
 | 종목 | 편입 | 편출 | 순증감 | 전일 | 보유 | 합계 평가액 |
 |---|---|---|---|---|---|---|
-| UNP 유니온퍼시픽 | 0 | 6 | **-6** | -1 | 5곳 | $959.1M |
+| UNP 유니온퍼시픽 | 0 | 6 | **-6** | · | 5곳 | $959.1M |
 | RVMD 레볼루션메디슨 | 1 | 4 | **-3** | · | 4곳 | $2.87B |
-| TMO 써모피셔 | 0 | 3 | **-3** | -1 | 4곳 | $3.20B |
-| UNH 유나이티드헬스 | 0 | 3 | **-3** | +1 | 3곳 | $3.03B |
+| TMO 써모피셔 | 0 | 3 | **-3** | · | 4곳 | $3.20B |
+| UNH 유나이티드헬스 | 0 | 3 | **-3** | · | 3곳 | $3.03B |
 | STM Stmicroelectronics N V | 0 | 3 | **-3** | · | 2곳 | $297.1M |
 | CRL Charles RIV Labs Intl | 0 | 3 | **-3** | · | 2곳 | $368.8M |
 | TPX Somnigroup Internation | 0 | 3 | **-3** | · | 0곳 | $0 |
-| GOOGL 알파벳 A | 2 | 4 | **-2** | +2 | 9곳 | $34.14B |
-| MSFT 마이크로소프트 | 2 | 4 | **-2** | -1 | 7곳 | $11.83B |
+| GOOGL 알파벳 A | 2 | 4 | **-2** | · | 9곳 | $34.14B |
+| MSFT 마이크로소프트 | 2 | 4 | **-2** | · | 7곳 | $11.83B |
 | ZYME 자임웍스 | 0 | 2 | **-2** | · | 3곳 | $794.2M |
 | CVS CVS | 1 | 3 | **-2** | · | 3곳 | $4.13B |
 | VTRS Viatris | 0 | 2 | **-2** | · | 3곳 | $77.2M |
@@ -84,51 +79,51 @@ _전일(2026-12-25) 대비 — ▲ 오름 · ▼ 내림 · ★ 새로 등장 · 
 
 | # | 전일 | 이름 | 1년 | 증감 | 상위 보유 |
 |---|---|---|---|---|---|
-| 1 | – | Slate Path Capital | **+46.4%** | -0.2p | UNP 유니온퍼시픽, U 유니티, RIVN Rivian Automotive |
-| 2 | – | EcoR1 Capital | **+30.5%** | +1.0p | ZYME 자임웍스, ANAB 아냅티스바이오, BMY BMS |
-| 3 | – | Baker Bros. Advisors | **+30.0%** | +1.1p | INCY 인사이트, ONC BeOne Medicines, RVMD 레볼루션메디슨 |
-| 4 | – | Glenview Capital Management | **+25.9%** | -0.4p | GPN 글로벌페이먼츠, THC 테닛헬스케어, META 메타 |
-| 5 | ▲1 | BVF | **+23.1%** | +1.5p | RVMD 레볼루션메디슨, KYMR 카이메라, GHRS GH Research |
-| 6 | ▼1 | D1 Capital Partners | **+22.0%** | -0.1p | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
-| 7 | – | Lakewood Capital Management | **+19.7%** | -0.4p | CI 시그나, AXTA Axalta Coating SYS, ICLR Icon PUB |
-| 8 | – | Boston Partners | **+19.2%** | +0.2p | AMZN 아마존, MSFT 마이크로소프트, JPM JP모건 |
-| 9 | – | Perceptive Advisors | **+18.5%** | +1.7p | PRAX 프락시스, AMLX Amylyx Pharmaceuticals, SYRE Spyre Therapeutics |
+| 1 | – | Slate Path Capital | **+46.4%** | · | UNP 유니온퍼시픽, U 유니티, RIVN Rivian Automotive |
+| 2 | – | EcoR1 Capital | **+30.5%** | · | ZYME 자임웍스, ANAB 아냅티스바이오, BMY BMS |
+| 3 | – | Baker Bros. Advisors | **+30.0%** | · | INCY 인사이트, ONC BeOne Medicines, RVMD 레볼루션메디슨 |
+| 4 | – | Glenview Capital Management | **+25.9%** | · | GPN 글로벌페이먼츠, THC 테닛헬스케어, META 메타 |
+| 5 | – | BVF | **+23.1%** | · | RVMD 레볼루션메디슨, KYMR 카이메라, GHRS GH Research |
+| 6 | – | D1 Capital Partners | **+22.0%** | · | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
+| 7 | – | Lakewood Capital Management | **+19.7%** | · | CI 시그나, AXTA Axalta Coating SYS, ICLR Icon PUB |
+| 8 | – | Boston Partners | **+19.2%** | · | AMZN 아마존, MSFT 마이크로소프트, JPM JP모건 |
+| 9 | – | Perceptive Advisors | **+18.5%** | · | PRAX 프락시스, AMLX Amylyx Pharmaceuticals, SYRE Spyre Therapeutics |
 | 10 | – | Viking Global Investors | **+15.9%** | · | TSM TSMC, V 비자, APD 에어프로덕츠 |
-| 11 | – | Empyrean Capital Partners | **+15.5%** | +0.2p | NONE Pagerduty, AER Aercap, VSAT Viasat |
+| 11 | – | Empyrean Capital Partners | **+15.5%** | · | NONE Pagerduty, AER Aercap, VSAT Viasat |
 | 12 | – | Fundsmith | **+13.6%** | · | WAT Waters, V 비자, MA 마스터카드 |
-| 13 | ▲3 | Vivo Capital | **+13.3%** | +0.8p | PRAX 프락시스, TRVI 트레비, ERAS 에라스카 |
-| 14 | – | Ariel Investments | **+12.7%** | -0.2p | MSGE Madison Square Garden, AMG Affiliated Managers, CRL Charles RIV Labs Intl |
-| 15 | ▼2 | Tudor Investment | **+12.1%** | -1.1p | QQQ 나스닥100 ETF, IWM 러셀2000 ETF, SPY S&P500 ETF |
-| 16 | ▼1 | Light Street Capital | **+12.0%** | -0.6p | TSM TSMC, AMD AMD, AVGO 브로드컴 |
+| 13 | – | Vivo Capital | **+13.3%** | · | PRAX 프락시스, TRVI 트레비, ERAS 에라스카 |
+| 14 | – | Ariel Investments | **+12.7%** | · | MSGE Madison Square Garden, AMG Affiliated Managers, CRL Charles RIV Labs Intl |
+| 15 | – | Tudor Investment | **+12.1%** | · | QQQ 나스닥100 ETF, IWM 러셀2000 ETF, SPY S&P500 ETF |
+| 16 | – | Light Street Capital | **+12.0%** | · | TSM TSMC, AMD AMD, AVGO 브로드컴 |
 | 17 | – | Farallon Capital Management | **+11.9%** | · | WBD 워너브러더스, KVUE Kenvue |
-| 18 | NEW | Rock Springs Capital Management | **+11.1%** | · | RVMD 레볼루션메디슨, TVTX 트래비어, LLY 일라이릴리 |
-| 19 | ▼1 | Dodge & Cox | **+10.9%** | +0.1p | JCI Johnson Controls Inter, SCHW 찰스슈왑, MSFT 마이크로소프트 |
-| 20 | ▼1 | First Eagle Investment Management | **+10.5%** | -0.3p | GOOG 알파벳 C, BDX 벡톤디킨슨, META 메타 |
+| 18 | – | Rock Springs Capital Management | **+11.1%** | · | RVMD 레볼루션메디슨, TVTX 트래비어, LLY 일라이릴리 |
+| 19 | – | Dodge & Cox | **+10.9%** | · | JCI Johnson Controls Inter, SCHW 찰스슈왑, MSFT 마이크로소프트 |
+| 20 | – | First Eagle Investment Management | **+10.5%** | · | GOOG 알파벳 C, BDX 벡톤디킨슨, META 메타 |
 
 ## 유명인 TOP 20
 
 | # | 전일 | 이름 | 1년 | 증감 | 상위 보유 |
 |---|---|---|---|---|---|
-| 1 | – | 폴 힐랄 | **+52.0%** | -1.7p | DLTR 달러트리 |
+| 1 | – | 폴 힐랄 | **+52.0%** | · | DLTR 달러트리 |
 | 2 | – | 폴 싱어 | **+25.9%** | · | PSX 필립스66, TFPM 트리플플래그, QQQ 나스닥100 ETF |
-| 3 | – | 키스 마이스터 | **+25.0%** | +0.5p | WGS 진디엑스, VST Vistra, VSTS 베스티스 |
+| 3 | – | 키스 마이스터 | **+25.0%** | · | WGS 진디엑스, VST Vistra, VSTS 베스티스 |
 | 4 | – | 퀜틴 코피 | **+23.8%** | · | AZTA Azenta, CNC Centene |
-| 5 | – | 댄 선드하임 | **+22.0%** | -0.1p | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
+| 5 | – | 댄 선드하임 | **+22.0%** | · | SPCX Space Exploration Tech, CART Maplebear, LSCC Lattice Semiconductor |
 | 6 | – | 노버트 로우 | **+21.2%** | · | BRK-A Berkshire Hathaway, CROX Crocs, PDD 핀둬둬 |
-| 7 | – | 알렉스 데너 | **+19.0%** | +0.4p | INVA 이노비바, IRWD 아이언우드, AMRN 아마린 |
+| 7 | – | 알렉스 데너 | **+19.0%** | · | INVA 이노비바, IRWD 아이언우드, AMRN 아마린 |
 | 8 | – | 팻 도시 | **+17.7%** | · | VEEV Veeva SYS, APP 앱러빈, META 메타 |
-| 9 | – | 빌 밀러 | **+16.7%** | +0.1p | NBR 네이버스, GTN 그레이미디어, CRGY Crescent Energy |
-| 10 | ▲1 | 넬슨 펠츠 | **+16.1%** | +0.2p | GE GE, SOLV Solventum, GEHC GE HealthCare Technolo |
-| 11 | ▼1 | 안드레아스 할보르센 | **+15.9%** | · | TSM TSMC, V 비자, APD 에어프로덕츠 |
-| 12 | – | 폴 튜더 존스 | **+12.1%** | -1.1p | QQQ 나스닥100 ETF, IWM 러셀2000 ETF, SPY S&P500 ETF |
-| 13 | – | 브루스 버코위츠 | **+12.0%** | +0.3p | JOE 세인트조, EPD 엔터프라이즈프로덕츠, BRK-B Berkshire Hathaway |
-| 14 | ▲1 | 제프 스미스 | **+11.2%** | +0.3p | IJH Ishares, QRVO Qorvo, KVUE Kenvue |
-| 15 | ▼1 | 크리스 혼 | **+11.2%** | +0.1p | GE GE, V 비자, MCO 무디스 |
-| 16 | ▲1 | 리루 | **+10.7%** | +0.3p | PDD 핀둬둬, GOOGL 알파벳 A, GOOG 알파벳 C |
-| 17 | ▼1 | 세스 클라만 | **+10.3%** | -0.3p | AMZN 아마존, ELV 엘리번스, QSR Restaurant Brands Intl |
-| 18 | – | 스티브 코언 | **+10.1%** | -0.1p | NONE Nebius N.V, SPY S&P500 ETF, AMZN 아마존 |
-| 19 | – | 워런 버핏 | **+9.3%** | +0.2p | AAPL 애플, AXP 아메리칸익스프레스, KO 코카콜라 |
-| 20 | – | 스탠리 드러켄밀러 | **+8.5%** | -0.2p | NTRA 나테라, STX 씨게이트, AMZN 아마존 |
+| 9 | – | 빌 밀러 | **+16.7%** | · | NBR 네이버스, GTN 그레이미디어, CRGY Crescent Energy |
+| 10 | – | 넬슨 펠츠 | **+16.1%** | · | GE GE, SOLV Solventum, GEHC GE HealthCare Technolo |
+| 11 | – | 안드레아스 할보르센 | **+15.9%** | · | TSM TSMC, V 비자, APD 에어프로덕츠 |
+| 12 | – | 폴 튜더 존스 | **+12.1%** | · | QQQ 나스닥100 ETF, IWM 러셀2000 ETF, SPY S&P500 ETF |
+| 13 | – | 브루스 버코위츠 | **+12.0%** | · | JOE 세인트조, EPD 엔터프라이즈프로덕츠, BRK-B Berkshire Hathaway |
+| 14 | – | 제프 스미스 | **+11.2%** | · | IJH Ishares, QRVO Qorvo, KVUE Kenvue |
+| 15 | – | 크리스 혼 | **+11.2%** | · | GE GE, V 비자, MCO 무디스 |
+| 16 | – | 리루 | **+10.7%** | · | PDD 핀둬둬, GOOGL 알파벳 A, GOOG 알파벳 C |
+| 17 | – | 세스 클라만 | **+10.3%** | · | AMZN 아마존, ELV 엘리번스, QSR Restaurant Brands Intl |
+| 18 | – | 스티브 코언 | **+10.1%** | · | NONE Nebius N.V, SPY S&P500 ETF, AMZN 아마존 |
+| 19 | – | 워런 버핏 | **+9.3%** | · | AAPL 애플, AXP 아메리칸익스프레스, KO 코카콜라 |
+| 20 | – | 스탠리 드러켄밀러 | **+8.5%** | · | NTRA 나테라, STX 씨게이트, AMZN 아마존 |
 
 ---
 
